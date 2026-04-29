@@ -1,0 +1,13 @@
+[tool.pylint.main]
+py-version = "3.13"
+ignore = ["tests"]
+
+[tool.pylint.messages_control]
+disable = [
+    "too-few-public-methods",
+    "missing-class-docstring",
+    "duplicate-code"
+]
+
+[tool.pylint.format]
+max-line-length = 100

@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - SECRET_KEY=local-dev-secret
+      - DATABASE_URL=sqlite:///./smart_tasks.db
+    volumes:
+      - .:/code
